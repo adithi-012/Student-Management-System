@@ -48,4 +48,8 @@ Run the following command in the terminal:
 - Login and authentication
 
 ## Project Status
-Currently under development as part of the Python internship.
+Completed and successfully tested.
+
+## Screenshots
+Project execution and testing screenshots are
+available in the screenshots folder.

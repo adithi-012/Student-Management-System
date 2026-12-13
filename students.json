@@ -1,1 +1,17 @@
-[]
+[
+    {
+        "roll_no": "101",
+        "name": "JOEY",
+        "marks": 99.0
+    },
+    {
+        "roll_no": "103",
+        "name": "CHANDLER",
+        "marks": 89.0
+    },
+    {
+        "roll_no": "104",
+        "name": "RACHEL",
+        "marks": 78.0
+    }
+]
